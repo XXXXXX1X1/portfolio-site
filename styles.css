@@ -139,6 +139,20 @@ a {
   text-transform: uppercase;
 }
 
+.availability-strip {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 0 18px;
+  padding: 10px 14px;
+  color: #07100c;
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, var(--amber), var(--cyan));
+  box-shadow: 0 12px 34px rgba(85, 214, 190, 0.16);
+}
+
 h1,
 h2,
 h3,
@@ -537,6 +551,12 @@ h3 {
 
   .hero-summary {
     font-size: 1.22rem;
+  }
+
+  .availability-strip {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
   }
 
   .hero-actions .button,
